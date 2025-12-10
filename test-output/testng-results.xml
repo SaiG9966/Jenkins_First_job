@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" total="1" passed="1">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Default suite" duration-ms="5938" started-at="2025-11-05T04:42:40Z" finished-at="2025-11-05T04:42:46Z">
+    <groups>
+    </groups>
+    <test name="Default test" duration-ms="5938" started-at="2025-11-05T04:42:40Z" finished-at="2025-11-05T04:42:46Z">
+      <class name="jenkins.TestCaseDemo.jenkinsTest">
+        <test-method status="PASS" signature="setUp()[pri:0, instance:jenkins.TestCaseDemo.jenkinsTest@7f690630]" name="setUp" is-config="true" duration-ms="4263" started-at="2025-11-05T10:12:40Z" finished-at="2025-11-05T10:12:44Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method status="PASS" signature="openFacebookLoginPage()[pri:0, instance:jenkins.TestCaseDemo.jenkinsTest@7f690630]" name="openFacebookLoginPage" duration-ms="978" started-at="2025-11-05T10:12:44Z" finished-at="2025-11-05T10:12:45Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openFacebookLoginPage -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:jenkins.TestCaseDemo.jenkinsTest@7f690630]" name="tearDown" is-config="true" duration-ms="689" started-at="2025-11-05T10:12:45Z" finished-at="2025-11-05T10:12:46Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jenkins.TestCaseDemo.jenkinsTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
